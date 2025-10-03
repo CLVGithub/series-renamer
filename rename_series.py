@@ -7,6 +7,7 @@ class Renamer:
     def __init__(self, directory, series_name):
         self._directory = directory
         self._series_name = series_name
+        # TODO: add regex functionality to extract season supplied by user for multi-digit recognition
         self._re = r"^\D*[0]*(\d)\D*[0]*(\d*).*\.(avi|mp4|mov|mkv|flv|wmv|webm|mpeg|mpg|m4v|3gp|3g2|vob|ogv|ts|mts|m2ts|mxf|f4v|rm|rmvb|asf|divx|xvid)$"
         self._test_directory = directory + "rename_test/"
         self._file_names = [

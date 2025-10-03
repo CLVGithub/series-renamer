@@ -7,6 +7,8 @@ def main():
         "The_Big_Bang_Theory",
     )
 
+    # TODO: implement functionality to choose between dummy and normal
+
     # renamer.rename_dummy_files()
     renamer.rename_files(False)
 
